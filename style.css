@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    min-height: 100vh;
+    background: linear-gradient( rgb(28, 28, 28), gray);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.box {
+
+    width: 30%;
+    margin: 50px auto;
+    background: linear-gradient( rgba(133, 132, 132, 0.87), rgb(197, 197, 197));
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+pre {
+    background:rgb(30, 29, 29);
+    color: rgb(6, 228, 184);
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+    overflow-x: auto;
+}
+
+.img {
+    width: 300px;
+    border: 7px solid rgb(12, 10, 10);
+    border-radius: 5px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+}
